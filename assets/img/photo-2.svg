@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="p2bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d7e5"/>
+      <stop offset=".48" stop-color="#d9c2f4"/>
+      <stop offset="1" stop-color="#8d6ac7"/>
+    </linearGradient>
+    <radialGradient id="p2sun" cx=".72" cy=".24" r=".38">
+      <stop offset="0" stop-color="#fff6fc" stop-opacity=".98"/>
+      <stop offset=".55" stop-color="#ffe0ef" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffe0ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p2arc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="p2blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#p2bg)"/>
+  <circle cx="570" cy="205" r="250" fill="url(#p2sun)"/>
+  <circle cx="180" cy="610" r="220" fill="#ffd2ea" opacity=".42" filter="url(#p2blur)"/>
+  <circle cx="655" cy="640" r="220" fill="#6d4aa4" opacity=".28" filter="url(#p2blur)"/>
+  <g fill="none" stroke="url(#p2arc)">
+    <circle cx="400" cy="400" r="150" stroke-width="1.4"/>
+    <circle cx="400" cy="400" r="215" stroke-width="1.2"/>
+    <circle cx="400" cy="400" r="280" stroke-width="1" stroke-dasharray="2 10"/>
+    <path d="M90 520 C 210 400 300 640 440 500 C 560 380 640 560 730 460" stroke-width="2.2"/>
+  </g>
+  <g fill="#6a438f" opacity=".5">
+    <circle cx="150" cy="170" r="2"/><circle cx="215" cy="235" r="1.5"/><circle cx="120" cy="290" r="1.5"/>
+    <circle cx="300" cy="130" r="1.6"/><circle cx="680" cy="380" r="2"/><circle cx="640" cy="470" r="1.4"/>
+    <circle cx="540" cy="660" r="1.8"/><circle cx="250" cy="690" r="1.7"/><circle cx="720" cy="150" r="1.4"/>
+  </g>
+  <g transform="translate(400 408) scale(1.55) translate(-50 -48)">
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z" fill="#fff" opacity=".55"/>
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z" fill="none" stroke="#fff" stroke-width="2.4"/>
+  </g>
+  <rect x="24" y="24" width="752" height="752" rx="26" fill="none" stroke="#fff" stroke-opacity=".28"/>
+</svg>

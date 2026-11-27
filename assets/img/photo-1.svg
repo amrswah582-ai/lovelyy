@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="p1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1030"/>
+      <stop offset=".52" stop-color="#43275f"/>
+      <stop offset="1" stop-color="#9a79c9"/>
+    </linearGradient>
+    <radialGradient id="p1pink" cx=".28" cy=".24" r=".62">
+      <stop offset="0" stop-color="#f7c7e2" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#f7c7e2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p1lav" cx=".76" cy=".8" r=".62">
+      <stop offset="0" stop-color="#b08cf5" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#b08cf5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p1vig" cx=".5" cy=".46" r=".78">
+      <stop offset=".55" stop-color="#140a23" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0d0617" stop-opacity=".7"/>
+    </radialGradient>
+    <filter id="p1blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+    <linearGradient id="p1heart" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff4fb"/>
+      <stop offset="1" stop-color="#e5d4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#p1bg)"/>
+  <circle cx="210" cy="250" r="250" fill="url(#p1pink)" filter="url(#p1blur)"/>
+  <circle cx="650" cy="760" r="280" fill="url(#p1lav)" filter="url(#p1blur)"/>
+  <g fill="#fff">
+    <circle cx="120" cy="570" r="2.5" opacity=".55"/>
+    <circle cx="290" cy="760" r="2" opacity=".4"/>
+    <circle cx="690" cy="240" r="2.6" opacity=".55"/>
+    <circle cx="560" cy="140" r="1.8" opacity=".35"/>
+    <circle cx="640" cy="520" r="2" opacity=".45"/>
+    <circle cx="175" cy="830" r="2.2" opacity=".35"/>
+    <circle cx="730" cy="620" r="1.6" opacity=".4"/>
+  </g>
+  <g transform="translate(400 470) scale(2.4) translate(-50 -48)" fill="none" stroke="url(#p1heart)" stroke-width="2.2" opacity=".9">
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z"/>
+    <path d="M50 76 C 42 69 21 53 21 35 C 21 24 28 18 37 18 C 44 18 48 22 50 27 C 52 22 56 18 63 18 C 72 18 79 24 79 35 C 79 53 58 69 50 76 Z" opacity=".28"/>
+  </g>
+  <circle cx="400" cy="470" r="255" fill="none" stroke="#f6ecff" stroke-opacity=".14"/>
+  <circle cx="400" cy="470" r="305" fill="none" stroke="#f6ecff" stroke-opacity=".07" stroke-dasharray="2 12"/>
+  <rect width="800" height="1000" fill="url(#p1vig)"/>
+  <rect x="26" y="26" width="748" height="948" rx="26" fill="none" stroke="#fff" stroke-opacity=".13"/>
+</svg>

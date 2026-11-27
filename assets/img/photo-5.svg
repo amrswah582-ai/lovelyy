@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="p5bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a1f52"/>
+      <stop offset=".5" stop-color="#8a5aa5"/>
+      <stop offset="1" stop-color="#f2b9c9"/>
+    </linearGradient>
+    <radialGradient id="p5orb1" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd6e2" stop-opacity=".95"/>
+      <stop offset=".7" stop-color="#ffb6cf" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#ffb6cf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p5orb2" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#c7a5ff" stop-opacity=".9"/>
+      <stop offset=".7" stop-color="#9d7ce8" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#9d7ce8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p5vig" cx=".5" cy=".45" r=".78">
+      <stop offset=".55" stop-color="#2a143c" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1a0b28" stop-opacity=".55"/>
+    </radialGradient>
+    <filter id="p5blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="42"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#p5bg)"/>
+  <circle cx="300" cy="330" r="230" fill="url(#p5orb1)" filter="url(#p5blur)"/>
+  <circle cx="520" cy="450" r="240" fill="url(#p5orb2)" filter="url(#p5blur)"/>
+  <circle cx="400" cy="380" r="190" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="1.2"/>
+  <circle cx="400" cy="380" r="140" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1"/>
+  <g transform="translate(400 382) scale(1.7) translate(-50 -48)" fill="#fff" opacity=".2">
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z"/>
+  </g>
+  <g transform="translate(400 382) scale(1.7) translate(-50 -48)" fill="none" stroke="#fff4fb" stroke-opacity=".8" stroke-width="1.7">
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="160" cy="160" r="2.2" opacity=".7"/>
+    <circle cx="660" cy="150" r="1.6" opacity=".5"/>
+    <circle cx="120" cy="660" r="1.8" opacity=".45"/>
+    <circle cx="700" cy="610" r="2.4" opacity=".55"/>
+    <circle cx="580" cy="90" r="1.4" opacity=".55"/>
+    <circle cx="90" cy="430" r="1.5" opacity=".4"/>
+  </g>
+  <rect width="800" height="800" fill="url(#p5vig)"/>
+  <rect x="24" y="24" width="752" height="752" rx="26" fill="none" stroke="#fff" stroke-opacity=".18"/>
+</svg>

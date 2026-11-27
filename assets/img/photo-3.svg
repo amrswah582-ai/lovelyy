@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100">
+  <defs>
+    <linearGradient id="p3bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c0718"/>
+      <stop offset=".45" stop-color="#251341"/>
+      <stop offset="1" stop-color="#5e3c8a"/>
+    </linearGradient>
+    <radialGradient id="p3moon" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff8ef"/>
+      <stop offset=".55" stop-color="#f4dfc8"/>
+      <stop offset="1" stop-color="#e6c7a8"/>
+    </radialGradient>
+    <radialGradient id="p3halo" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f3dfc9" stop-opacity=".55"/>
+      <stop offset=".6" stop-color="#b08cf5" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#b08cf5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p3hill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#190d2b"/>
+      <stop offset="1" stop-color="#3f2465"/>
+    </linearGradient>
+    <filter id="p3blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1100" fill="url(#p3bg)"/>
+  <circle cx="540" cy="250" r="210" fill="url(#p3halo)" filter="url(#p3blur)"/>
+  <circle cx="540" cy="250" r="104" fill="url(#p3moon)"/>
+  <circle cx="575" cy="218" r="18" fill="#d9bda0" opacity=".35"/>
+  <circle cx="510" cy="290" r="11" fill="#d9bda0" opacity=".28"/>
+  <circle cx="552" cy="300" r="7" fill="#d9bda0" opacity=".22"/>
+  <g fill="#fff">
+    <circle cx="120" cy="160" r="2.4" opacity=".8"/>
+    <circle cx="250" cy="260" r="1.6" opacity=".5"/>
+    <circle cx="700" cy="140" r="2" opacity=".65"/>
+    <circle cx="185" cy="430" r="1.8" opacity=".45"/>
+    <circle cx="320" cy="150" r="1.3" opacity=".5"/>
+    <circle cx="660" cy="430" r="2.2" opacity=".5"/>
+    <circle cx="90" cy="560" r="1.5" opacity=".35"/>
+    <circle cx="730" cy="580" r="1.7" opacity=".4"/>
+    <circle cx="390" cy="340" r="1.4" opacity=".5"/>
+    <circle cx="455" cy="120" r="1.8" opacity=".6"/>
+  </g>
+  <g transform="translate(300 620) scale(1.45) translate(-50 -48)" fill="none" stroke="#f3e7ff" stroke-opacity=".75" stroke-width="2">
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z"/>
+  </g>
+  <g stroke="#cbb4ec" stroke-opacity=".35" stroke-width="1">
+    <path d="M300 660 L 382 700 L 455 660 L 530 705"/>
+    <circle cx="300" cy="660" r="3" fill="#f3e7ff"/>
+    <circle cx="382" cy="700" r="2.4" fill="#f3e7ff"/>
+    <circle cx="455" cy="660" r="2" fill="#f3e7ff"/>
+    <circle cx="530" cy="705" r="2.6" fill="#f3e7ff"/>
+  </g>
+  <path d="M0 890 C 170 810 260 940 410 880 C 560 820 660 900 800 850 L 800 1100 L 0 1100 Z" fill="url(#p3hill)"/>
+  <path d="M0 960 C 200 900 330 1010 520 950 C 650 910 730 970 800 940 L 800 1100 L 0 1100 Z" fill="#130a21"/>
+  <rect x="26" y="26" width="748" height="1048" rx="26" fill="none" stroke="#fff" stroke-opacity=".12"/>
+</svg>

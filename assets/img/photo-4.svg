@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" width="800" height="900">
+  <defs>
+    <linearGradient id="p4bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ede4fb"/>
+      <stop offset=".55" stop-color="#cdbaf0"/>
+      <stop offset="1" stop-color="#9d80d4"/>
+    </linearGradient>
+    <linearGradient id="p4wave1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7a55b8" stop-opacity=".05"/>
+      <stop offset=".5" stop-color="#6b459f" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#f2c3df" stop-opacity=".1"/>
+    </linearGradient>
+    <linearGradient id="p4wave2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".05"/>
+    </linearGradient>
+    <radialGradient id="p4sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset=".6" stop-color="#ffd9e8"/>
+      <stop offset="1" stop-color="#ffd9e8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="p4blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+  <rect width="800" height="900" fill="url(#p4bg)"/>
+  <circle cx="590" cy="230" r="190" fill="url(#p4sun)"/>
+  <circle cx="590" cy="230" r="72" fill="#fff5e8" opacity=".8"/>
+  <circle cx="170" cy="700" r="230" fill="#a98ae0" opacity=".4" filter="url(#p4blur)"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-40 330 C 120 230 240 440 400 340 C 560 240 680 420 850 320" stroke="url(#p4wave1)" stroke-width="38"/>
+    <path d="M-40 430 C 120 330 250 540 410 440 C 570 340 690 520 850 420" stroke="url(#p4wave1)" stroke-width="24" opacity=".7"/>
+    <path d="M-40 530 C 130 430 250 640 420 540 C 590 440 700 620 850 520" stroke="url(#p4wave2)" stroke-width="2.4"/>
+    <path d="M-40 620 C 130 520 260 730 430 630 C 600 530 710 710 850 610" stroke="url(#p4wave2)" stroke-width="1.6" opacity=".7"/>
+    <path d="M-40 710 C 140 610 270 820 440 720 C 610 620 720 800 850 700" stroke="#7a55b8" stroke-opacity=".28" stroke-width="1.4"/>
+  </g>
+  <g transform="translate(400 455) scale(1.35) translate(-50 -48)" fill="none" stroke="#5f3c94" stroke-opacity=".5" stroke-width="2">
+    <path d="M50 88 C 39 79 10 59 10 33 C 10 18 21 8 35 8 C 43 8 49 12 50 18 C 51 12 57 8 65 8 C 79 8 90 18 90 33 C 90 59 61 79 50 88 Z"/>
+  </g>
+  <g fill="#5f3c94" opacity=".35">
+    <circle cx="130" cy="130" r="2"/><circle cx="180" cy="190" r="1.4"/><circle cx="690" cy="720" r="2"/>
+    <circle cx="660" cy="780" r="1.4"/><circle cx="95" cy="820" r="1.6"/><circle cx="720" cy="120" r="1.5"/>
+  </g>
+  <rect x="24" y="24" width="752" height="852" rx="26" fill="none" stroke="#fff" stroke-opacity=".45"/>
+</svg>
